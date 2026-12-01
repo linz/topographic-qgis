@@ -26,7 +26,7 @@
             <Option name="color" type="QString" value="240,210,89,255,hsv:0.13333334028720856,0.62745100259780884,0.94117647409439087,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="topo50_rock.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_rock.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>

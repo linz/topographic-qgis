@@ -53,7 +53,7 @@
             <Option name="color" type="QString" value="190,178,151,255,rgb:0.7450981,0.6980392,0.5921569,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_marine_beacon.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_marine_beacon.svg"/>
             <Option name="offset" type="QString" value="-0.10000000000000001,-1"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -130,7 +130,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_ladder.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_ladder.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -168,7 +168,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_lighthouse.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_lighthouse.svg"/>
             <Option name="offset" type="QString" value="0,-1"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -206,7 +206,7 @@
             <Option name="color" type="QString" value="255,158,23,255,cmyk:0,0.3803921639919281,0.90980392694473267,0,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_mast.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_mast.svg"/>
             <Option name="offset" type="QString" value="0,0.10000000000000001"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -337,7 +337,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_radar_dome.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_radar_dome.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -375,7 +375,7 @@
             <Option name="color" type="QString" value="152,125,183,255,cmyk:0.16940565407276154,0.31694513559341431,0,0.28235295414924622,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_redoubt.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_redoubt.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -413,7 +413,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_radar_dome.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_radar_dome.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -490,7 +490,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="1"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_shaft.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_shaft.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -567,7 +567,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_stockyard.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_stockyard.svg"/>
             <Option name="offset" type="QString" value="0,0.06"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -605,7 +605,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_bivouac_rock.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_bivouac_rock.svg"/>
             <Option name="offset" type="QString" value="0,0.10000000000000001"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -643,7 +643,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_tank_fuel.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_tank_fuel.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -720,7 +720,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="1.1589"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_tower.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_tower.svg"/>
             <Option name="offset" type="QString" value="0,-0.6588235294117647"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -758,7 +758,7 @@
             <Option name="color" type="QString" value="0,0,0,0,cmyk:0,0,0,1,0"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_well.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_well.svg"/>
             <Option name="offset" type="QString" value="0,0.10000000000000001"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -796,7 +796,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_windmill.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_windmill.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -834,7 +834,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_windmill_power.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_windmill_power.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -1145,7 +1145,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_floodgate.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_floodgate.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -1189,7 +1189,7 @@
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_gate.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_gate.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -1233,7 +1233,7 @@
             <Option name="color" type="QString" value="255,69,56,255,cmyk:0,0.7300068736076355,0.77999544143676758,0,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_gate.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_gate.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>

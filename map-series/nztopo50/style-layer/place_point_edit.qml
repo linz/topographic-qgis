@@ -30,7 +30,7 @@
             <Option name="color" type="QString" value="0,0,0,255,rgb:0,0,0,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_cave.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_cave.svg"/>
             <Option name="offset" type="QString" value="0,-0.40000000000000002"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -68,7 +68,7 @@
             <Option name="color" type="QString" value="105,193,209,255,hsv:0.52499997615814209,0.49803921580314636,0.81960785388946533,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_cemetery_point.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_cemetery_point.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -106,7 +106,7 @@
             <Option name="color" type="QString" value="255,127,0,255,rgb:1,0.4980392,0,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_historic_site.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_historic_site.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -144,7 +144,7 @@
             <Option name="color" type="QString" value="0,0,0,255,rgb:0,0,0,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_monument.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_monument.svg"/>
             <Option name="offset" type="QString" value="0,-0.80000000000000004"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
@@ -182,7 +182,7 @@
             <Option name="color" type="QString" value="191,219,48,255,hsv:0.1944444477558136,0.78039216995239258,0.85882353782653809,1"/>
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_pā.svg"/>
+            <Option name="name" type="QString" value="../symbol/nztopo50_pā.svg"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
