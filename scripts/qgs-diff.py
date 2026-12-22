@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Surface the real changes to QGIS .qgs project files, free of session churn.
+"""Surface the real changes to QGIS .qgs project and .qml layer style files,
+free of session churn.
 
 QGIS rewrites a lot of per-session state into the .qgs on every open/save
 (canvas view, legend expand/collapse, cached layer extents, snapping, save
@@ -10,15 +11,21 @@ so output is independent of the order a given QGIS version happens to write.
 
 Two subcommands:
 
-    qgs-diff.py emit FILE.qgs        # churn-free XML of one file to stdout
-    qgs-diff.py emit -               # ... reading the .qgs from stdin
-    qgs-diff.py diff --base BRANCH   # markdown diff of every changed .qgs
+    qgs-diff.py emit FILE.qgs|.qml   # churn-free XML of one file to stdout
+    qgs-diff.py emit -               # ... reading the file from stdin
+    qgs-diff.py diff --base BRANCH   # markdown diff of every changed .qgs/.qml
                                      # between merge-base(BRANCH) and HEAD
 
-CI runs `diff` on a pull request: for each changed .qgs it simplifies the
+CI runs `diff` on a pull request: for each changed .qgs/.qml it simplifies the
 merge-base version and the head version, diffs the two clean forms, and writes
 a per-file markdown block (skipping files where only churn changed). That diff
 is fed to an LLM for a human-readable summary. Nothing derived is committed.
+
+A .qml layer style file is the same <qgis> XML as a <maplayer> in a .qgs, so it
+goes through the same simplification. A .qml that is added or deleted outright
+is described by a short digest (geometry, renderer, rules/categories, labelling,
+scale range) instead of its full text: a PR adding dozens of styles would
+otherwise blow the LLM input budget on thousands of lines of "+".
 
 Removed by `simplify` (still present in the committed .qgs):
     current canvas view, legend expand/collapse and checked state, cached
@@ -151,33 +158,132 @@ def simplified(data: bytes) -> str:
     return ET.tostring(root, encoding="unicode") + "\n"
 
 
+GEOMETRY_TYPES = {"0": "point", "1": "line", "2": "polygon", "3": "unknown", "4": "no geometry"}
+
+
+def _rule_lines(rules_el, child_tag: str, depth: int = 0) -> list:
+    """One line per rule (nested rules indented), with label and filter."""
+    lines = []
+    for rule in rules_el.findall(child_tag):
+        parts = [rule.get("label") or rule.get("description") or "(no label)"]
+        if rule.get("filter"):
+            parts.append(f"filter: {rule.get('filter')}")
+        if rule.get("scalemindenom") or rule.get("scalemaxdenom"):
+            parts.append(
+                f"scale 1:{rule.get('scalemaxdenom', '0')}-1:{rule.get('scalemindenom', '0')}"
+            )
+        if rule.get("active") == "0":
+            parts.append("inactive")
+        lines.append("  " * depth + "- " + "; ".join(parts))
+        lines += _rule_lines(rule, child_tag, depth + 1)
+    return lines
+
+
+def qml_digest(data: bytes) -> str:
+    """Short plain-text description of a .qml layer style file."""
+    root = ET.fromstring(data)
+    out = []
+    geom = root.findtext("layerGeometryType")
+    if geom is not None:
+        out.append(f"geometry: {GEOMETRY_TYPES.get(geom.strip(), geom.strip())}")
+    if root.get("hasScaleBasedVisibilityFlag") == "1":
+        out.append(
+            f"layer scale range: 1:{root.get('maxScale', '0')}-1:{root.get('minScale', '0')}"
+        )
+    if root.get("styleCategories"):
+        out.append(f"style categories: {root.get('styleCategories')}")
+
+    renderer = root.find("renderer-v2")
+    if renderer is not None:
+        rtype = renderer.get("type", "?")
+        extra = []
+        for attr in ("attr", "referencescale"):
+            if renderer.get(attr):
+                extra.append(f"{attr}={renderer.get(attr)}")
+        out.append(f"renderer: {rtype}" + (f" ({', '.join(extra)})" if extra else ""))
+        rules = renderer.find("rules")
+        if rules is not None:
+            out += _rule_lines(rules, "rule")
+        for container, tag in (("categories", "category"), ("ranges", "range")):
+            el = renderer.find(container)
+            if el is not None:
+                for item in el.findall(tag):
+                    label = item.get("label") or item.get("value") or ""
+                    bounds = (
+                        f" [{item.get('lower')}-{item.get('upper')}]"
+                        if tag == "range"
+                        else f" (value {item.get('value')})"
+                    )
+                    off = "; inactive" if item.get("render") == "false" else ""
+                    out.append(f"- {label}{bounds}{off}")
+
+    labeling = root.find("labeling")
+    if root.get("labelsEnabled") == "1" and labeling is not None:
+        out.append(f"labelling: {labeling.get('type', '?')}")
+        rules = labeling.find("rules")
+        if rules is not None:
+            out += _rule_lines(rules, "rule")
+        settings = labeling.find("settings")
+        if settings is not None:
+            ts = settings.find("text-style")
+            if ts is not None:
+                out.append(
+                    f"- field/expression: {ts.get('fieldName')}; font: "
+                    f"{ts.get('fontFamily')} {ts.get('namedStyle', '')} {ts.get('fontSize')}"
+                )
+    else:
+        out.append("labelling: off")
+
+    widgets = [
+        f.get("name") for f in root.iter("field") if f.find("editWidget") is not None
+    ]
+    if widgets:
+        out.append(f"edit form fields: {len(widgets)} ({', '.join(widgets)})")
+    return "\n".join(out) + "\n"
+
+
 def _git(*args: str) -> str:
     return subprocess.run(
         ["git", *args], check=True, capture_output=True, text=True
     ).stdout
 
 
+def _read_at(ref: str, path: str) -> bytes:
+    """Raw bytes of `path` at git `ref`; empty if absent there."""
+    show = subprocess.run(["git", "show", f"{ref}:{path}"], capture_output=True)
+    return show.stdout if show.returncode == 0 else b""
+
+
 def _simplified_at(ref: str, path: str) -> str:
     """Simplified XML of `path` at git `ref`; empty string if absent there."""
-    show = subprocess.run(
-        ["git", "show", f"{ref}:{path}"], capture_output=True
-    )
-    return simplified(show.stdout) if show.returncode == 0 else ""
+    return simplified(_read_at(ref, path))
 
 
 def build_diff(base_ref: str) -> str:
-    """Markdown diff of every changed .qgs between merge-base(base_ref) and HEAD."""
+    """Markdown diff of every changed .qgs/.qml between merge-base(base_ref) and HEAD."""
     if not _git("rev-parse", "--verify", "--quiet", f"origin/{base_ref}").strip():
         subprocess.run(
             ["git", "fetch", "--no-tags", "--quiet", "origin", base_ref], check=True
         )
     merge_base = _git("merge-base", f"origin/{base_ref}", "HEAD").strip()
-    changed = _git("diff", "--name-only", merge_base, "HEAD", "--", "*.qgs").split()
+    changed = _git(
+        "diff", "--name-only", merge_base, "HEAD", "--", "*.qgs", "*.qml"
+    ).splitlines()
 
     blocks = []
     for path in changed:
-        base = _simplified_at(merge_base, path)
-        head = simplified(open(path, "rb").read()) if os.path.exists(path) else ""
+        base_raw = _read_at(merge_base, path)
+        head_raw = open(path, "rb").read() if os.path.exists(path) else b""
+        if path.endswith(".qml") and not (base_raw.strip() and head_raw.strip()):
+            # Whole style file added or deleted: digest, not full text.
+            status = "added" if head_raw.strip() else "deleted"
+            digest = qml_digest(head_raw or base_raw)
+            blocks.append(
+                f"### {path}\n_Layer style file {status}. Digest:_\n```\n{digest}```\n\n"
+            )
+            continue
+        base = simplified(base_raw)
+        head = simplified(head_raw)
         if base == head:
             continue  # only churn changed
         body = "".join(
@@ -186,6 +292,10 @@ def build_diff(base_ref: str) -> str:
                 head.splitlines(keepends=True),
                 fromfile=f"a/{path}",
                 tofile=f"b/{path}",
+                # Style files are long one-line elements (a <text-style> line
+                # alone is ~1 KB): 2 lines keeps the owning <rule> in view
+                # without context swamping the input budget.
+                n=2 if path.endswith(".qml") else 3,
             )
         )
         blocks.append(f"### {path}\n```diff\n{body}```\n\n")
@@ -195,9 +305,9 @@ def build_diff(base_ref: str) -> str:
 def main(argv):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="cmd", required=True)
-    emit = sub.add_parser("emit", help="churn-free XML of one .qgs to stdout")
-    emit.add_argument("file", help="path to a .qgs, or - for stdin")
-    diff = sub.add_parser("diff", help="markdown diff of changed .qgs files")
+    emit = sub.add_parser("emit", help="churn-free XML of one .qgs/.qml to stdout")
+    emit.add_argument("file", help="path to a .qgs or .qml, or - for stdin")
+    diff = sub.add_parser("diff", help="markdown diff of changed .qgs/.qml files")
     diff.add_argument("--base", required=True, help="PR base branch name")
     args = parser.parse_args(argv)
 
