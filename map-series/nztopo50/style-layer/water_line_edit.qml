@@ -30,7 +30,7 @@
             <Option name="joinstyle" type="QString" value="bevel"/>
             <Option name="line_color" type="QString" value="166,206,227,255,rgb:0.6509804,0.8078431,0.8901961,1"/>
             <Option name="line_style" type="QString" value="solid"/>
-            <Option name="line_width" type="QString" value="0.2"/>
+            <Option name="line_width" type="QString" value="0.05"/>
             <Option name="line_width_unit" type="QString" value="MM"/>
             <Option name="offset" type="QString" value="0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>

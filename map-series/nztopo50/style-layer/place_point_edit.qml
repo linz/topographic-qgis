@@ -31,7 +31,7 @@
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
             <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_cave.svg"/>
-            <Option name="offset" type="QString" value="0,-0.40000000000000002"/>
+            <Option name="offset" type="QString" value="0,-0.32727272727272727"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
             <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
@@ -40,7 +40,7 @@
             <Option name="outline_width_unit" type="QString" value="MM"/>
             <Option name="parameters"/>
             <Option name="scale_method" type="QString" value="diameter"/>
-            <Option name="size" type="QString" value="2.2"/>
+            <Option name="size" type="QString" value="1.8"/>
             <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="size_unit" type="QString" value="MM"/>
             <Option name="vertical_anchor_point" type="QString" value="1"/>
@@ -116,7 +116,7 @@
             <Option name="outline_width_unit" type="QString" value="MM"/>
             <Option name="parameters"/>
             <Option name="scale_method" type="QString" value="diameter"/>
-            <Option name="size" type="QString" value="1.06053"/>
+            <Option name="size" type="QString" value="1.5"/>
             <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="size_unit" type="QString" value="MM"/>
             <Option name="vertical_anchor_point" type="QString" value="1"/>
@@ -145,7 +145,7 @@
             <Option name="fixedAspectRatio" type="QString" value="0"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
             <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_monument.svg"/>
-            <Option name="offset" type="QString" value="0,-0.80000000000000004"/>
+            <Option name="offset" type="QString" value="0,-0.8666666666666667"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
             <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
@@ -154,7 +154,7 @@
             <Option name="outline_width_unit" type="QString" value="MM"/>
             <Option name="parameters"/>
             <Option name="scale_method" type="QString" value="diameter"/>
-            <Option name="size" type="QString" value="1.2"/>
+            <Option name="size" type="QString" value="1.3"/>
             <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="size_unit" type="QString" value="MM"/>
             <Option name="vertical_anchor_point" type="QString" value="1"/>
@@ -192,7 +192,7 @@
             <Option name="outline_width_unit" type="QString" value="MM"/>
             <Option name="parameters"/>
             <Option name="scale_method" type="QString" value="diameter"/>
-            <Option name="size" type="QString" value="2"/>
+            <Option name="size" type="QString" value="1.8"/>
             <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="size_unit" type="QString" value="MM"/>
             <Option name="vertical_anchor_point" type="QString" value="1"/>
@@ -218,14 +218,14 @@
           <Option type="Map">
             <Option name="angle" type="QString" value="0"/>
             <Option name="cap_style" type="QString" value="square"/>
-            <Option name="color" type="QString" value="214,60,29,255,hsv:0.02777777798473835,0.86274510622024536,0.83921569585800171,1"/>
+            <Option name="color" type="QString" value="241,99,235,255,cmyk:0,0.59011214971542358,0.0236057061702013,0.05490196123719215,1"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
             <Option name="joinstyle" type="QString" value="bevel"/>
             <Option name="name" type="QString" value="circle"/>
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
-            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+            <Option name="outline_color" type="QString" value="35,35,35,0,rgb:0.1372549,0.1372549,0.1372549,0"/>
             <Option name="outline_style" type="QString" value="solid"/>
             <Option name="outline_width" type="QString" value="0"/>
             <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>

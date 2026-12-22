@@ -12,11 +12,11 @@
       <rule filter=" &quot;type&quot;  =  'moraine' " key="{ea114a99-85b0-4709-a3ac-5f8c5f3c820b}" label="moraine" symbol="1"/>
       <rule filter=" &quot;type&quot;  =  'moraine_wall' " key="{cf991673-fbd5-4212-b5d3-e74c08ef17ea}" label="moraine_wall" symbol="2"/>
       <rule filter=" &quot;type&quot;  =  'mud' " key="{5ddfed5b-2b97-4598-bfd8-84004588ba34}" label="mud" symbol="3"/>
-      <rule filter=" &quot;type&quot;  =  'rapid' " key="{5134c8d5-4a50-40c9-96d7-48f4db470454}" label="rapid" symbol="4"/>
-      <rule filter=" &quot;type&quot;  =  'sand' " key="{32ef0a04-9d5e-437b-828c-5d1f3266f9b2}" label="sand" symbol="5"/>
-      <rule filter=" &quot;type&quot;  =  'scree' " key="{9a2a1c59-962b-4b5e-a0d8-de2167c6c971}" label="scree" symbol="6"/>
-      <rule filter=" &quot;type&quot;  =  'shingle' " key="{f206e2f9-e5a8-45e0-8d49-c44a16781b3c}" label="shingle" symbol="7"/>
-      <rule filter=" &quot;type&quot;  =  'swamp'  " key="{6a25b3e9-f707-4230-9621-4c6f1d3f38f4}" label="swamp" symbol="8"/>
+      <rule filter=" &quot;type&quot;  =  'sand' " key="{32ef0a04-9d5e-437b-828c-5d1f3266f9b2}" label="sand" symbol="4"/>
+      <rule filter=" &quot;type&quot;  =  'scree' " key="{9a2a1c59-962b-4b5e-a0d8-de2167c6c971}" label="scree" symbol="5"/>
+      <rule filter=" &quot;type&quot;  =  'shingle' " key="{f206e2f9-e5a8-45e0-8d49-c44a16781b3c}" label="shingle" symbol="6"/>
+      <rule filter=" &quot;type&quot;  =  'swamp'  " key="{6a25b3e9-f707-4230-9621-4c6f1d3f38f4}" label="swamp" symbol="7"/>
+      <rule filter="ELSE" key="{977f288b-db80-4fd4-9a0d-edb61c31c58b}" symbol="8"/>
     </rules>
     <symbols>
       <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="0" type="fill">
@@ -69,10 +69,32 @@
             <Option name="parameters"/>
             <Option name="pattern_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="pattern_width_unit" type="QString" value="MM"/>
-            <Option name="svgFile" type="QString" value="C:/Temp/Kart/topographic-qgis/layer-style/topo50_svg/topo50_shingle_poly.svg"/>
+            <Option name="svgFile" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_shingle.svg"/>
             <Option name="svg_outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="svg_outline_width_unit" type="QString" value="MM"/>
             <Option name="width" type="QString" value="10"/>
+          </Option>
+          <data_defined_properties>
+            <Option type="Map">
+              <Option name="name" type="QString" value=""/>
+              <Option name="properties"/>
+              <Option name="type" type="QString" value="collection"/>
+            </Option>
+          </data_defined_properties>
+        </layer>
+        <layer class="SimpleFill" enabled="1" id="{d46efaa6-3c76-42e8-967f-5521ce070aa3}" locked="0" pass="0">
+          <Option type="Map">
+            <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="color" type="QString" value="0,0,255,0,rgb:0,0,1,0"/>
+            <Option name="joinstyle" type="QString" value="bevel"/>
+            <Option name="offset" type="QString" value="0,0"/>
+            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="offset_unit" type="QString" value="MM"/>
+            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+            <Option name="outline_style" type="QString" value="solid"/>
+            <Option name="outline_width" type="QString" value="0.06"/>
+            <Option name="outline_width_unit" type="QString" value="MM"/>
+            <Option name="style" type="QString" value="solid"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
@@ -334,42 +356,11 @@
             <Option name="type" type="QString" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SimpleFill" enabled="1" id="{af2aeaf8-15c8-4657-9be2-a6b6226e5cb9}" locked="0" pass="0">
-          <Option type="Map">
-            <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="color" type="QString" value="0,158,255,255,cmyk:1,0.3799954354763031,0,0,1"/>
-            <Option name="joinstyle" type="QString" value="bevel"/>
-            <Option name="offset" type="QString" value="0,0"/>
-            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="offset_unit" type="QString" value="MM"/>
-            <Option name="outline_color" type="QString" value="0,158,255,255,cmyk:1,0.3799954354763031,0,0,1"/>
-            <Option name="outline_style" type="QString" value="solid"/>
-            <Option name="outline_width" type="QString" value="0.2"/>
-            <Option name="outline_width_unit" type="QString" value="MM"/>
-            <Option name="style" type="QString" value="no"/>
-          </Option>
-          <data_defined_properties>
-            <Option type="Map">
-              <Option name="name" type="QString" value=""/>
-              <Option name="properties"/>
-              <Option name="type" type="QString" value="collection"/>
-            </Option>
-          </data_defined_properties>
-        </layer>
-      </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="5" type="fill">
-        <data_defined_properties>
-          <Option type="Map">
-            <Option name="name" type="QString" value=""/>
-            <Option name="properties"/>
-            <Option name="type" type="QString" value="collection"/>
-          </Option>
-        </data_defined_properties>
         <layer class="LinePatternFill" enabled="1" id="{b61cfb36-62bd-4389-a42d-b0624eed5f8a}" locked="0" pass="0">
           <Option type="Map">
             <Option name="angle" type="QString" value="45"/>
             <Option name="clip_mode" type="QString" value="during_render"/>
-            <Option name="color" type="QString" value="242,242,33,255,rgb:0.9490196,0.9490196,0.1295644,1"/>
+            <Option name="color" type="QString" value="253,191,111,255,rgb:0.9921569,0.7490196,0.4352941,1"/>
             <Option name="coordinate_reference" type="QString" value="feature"/>
             <Option name="distance" type="QString" value="2"/>
             <Option name="distance_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
@@ -390,7 +381,7 @@
               <Option name="type" type="QString" value="collection"/>
             </Option>
           </data_defined_properties>
-          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="@5@0" type="line">
+          <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="@4@0" type="line">
             <data_defined_properties>
               <Option type="Map">
                 <Option name="name" type="QString" value=""/>
@@ -410,7 +401,7 @@
                 <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
                 <Option name="draw_inside_polygon" type="QString" value="0"/>
                 <Option name="joinstyle" type="QString" value="bevel"/>
-                <Option name="line_color" type="QString" value="242,242,33,255,rgb:0.9490196,0.9490196,0.1295644,1"/>
+                <Option name="line_color" type="QString" value="253,191,111,255,rgb:0.9921569,0.7490196,0.4352941,1"/>
                 <Option name="line_style" type="QString" value="solid"/>
                 <Option name="line_width" type="QString" value="0.1"/>
                 <Option name="line_width_unit" type="QString" value="MM"/>
@@ -450,7 +441,7 @@
             <Option name="dash_pattern_offset_unit" type="QString" value="MM"/>
             <Option name="draw_inside_polygon" type="QString" value="0"/>
             <Option name="joinstyle" type="QString" value="bevel"/>
-            <Option name="line_color" type="QString" value="242,242,33,255,rgb:0.9490196,0.9490196,0.1295644,1"/>
+            <Option name="line_color" type="QString" value="253,191,111,255,rgb:0.9921569,0.7490196,0.4352941,1"/>
             <Option name="line_style" type="QString" value="solid"/>
             <Option name="line_width" type="QString" value="0.1"/>
             <Option name="line_width_unit" type="QString" value="MM"/>
@@ -467,6 +458,61 @@
             <Option name="tweak_dash_pattern_on_corners" type="QString" value="0"/>
             <Option name="use_custom_dash" type="QString" value="0"/>
             <Option name="width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+          </Option>
+          <data_defined_properties>
+            <Option type="Map">
+              <Option name="name" type="QString" value=""/>
+              <Option name="properties"/>
+              <Option name="type" type="QString" value="collection"/>
+            </Option>
+          </data_defined_properties>
+        </layer>
+      </symbol>
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="5" type="fill">
+        <data_defined_properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data_defined_properties>
+        <layer class="SVGFill" enabled="1" id="{b02e3522-cb10-49b3-9be8-d06ec33ebc97}" locked="0" pass="0">
+          <Option type="Map">
+            <Option name="angle" type="QString" value="0"/>
+            <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
+            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+            <Option name="outline_width" type="QString" value="0.26"/>
+            <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="outline_width_unit" type="QString" value="MM"/>
+            <Option name="parameters"/>
+            <Option name="pattern_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="pattern_width_unit" type="QString" value="MM"/>
+            <Option name="svgFile" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_shingle.svg"/>
+            <Option name="svg_outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="svg_outline_width_unit" type="QString" value="MM"/>
+            <Option name="width" type="QString" value="10"/>
+          </Option>
+          <data_defined_properties>
+            <Option type="Map">
+              <Option name="name" type="QString" value=""/>
+              <Option name="properties"/>
+              <Option name="type" type="QString" value="collection"/>
+            </Option>
+          </data_defined_properties>
+        </layer>
+        <layer class="SimpleFill" enabled="1" id="{d46efaa6-3c76-42e8-967f-5521ce070aa3}" locked="0" pass="0">
+          <Option type="Map">
+            <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="color" type="QString" value="0,0,255,0,rgb:0,0,1,0"/>
+            <Option name="joinstyle" type="QString" value="bevel"/>
+            <Option name="offset" type="QString" value="0,0"/>
+            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="offset_unit" type="QString" value="MM"/>
+            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+            <Option name="outline_style" type="QString" value="solid"/>
+            <Option name="outline_width" type="QString" value="0.06"/>
+            <Option name="outline_width_unit" type="QString" value="MM"/>
+            <Option name="style" type="QString" value="solid"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
@@ -496,10 +542,32 @@
             <Option name="parameters"/>
             <Option name="pattern_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="pattern_width_unit" type="QString" value="MM"/>
-            <Option name="svgFile" type="QString" value="C:/Temp/Kart/topographic-qgis/layer-style/topo50_svg/topo50_shingle_poly.svg"/>
+            <Option name="svgFile" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_shingle.svg"/>
             <Option name="svg_outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="svg_outline_width_unit" type="QString" value="MM"/>
             <Option name="width" type="QString" value="10"/>
+          </Option>
+          <data_defined_properties>
+            <Option type="Map">
+              <Option name="name" type="QString" value=""/>
+              <Option name="properties"/>
+              <Option name="type" type="QString" value="collection"/>
+            </Option>
+          </data_defined_properties>
+        </layer>
+        <layer class="SimpleFill" enabled="1" id="{d46efaa6-3c76-42e8-967f-5521ce070aa3}" locked="0" pass="0">
+          <Option type="Map">
+            <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="color" type="QString" value="0,0,255,0,rgb:0,0,1,0"/>
+            <Option name="joinstyle" type="QString" value="bevel"/>
+            <Option name="offset" type="QString" value="0,0"/>
+            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="offset_unit" type="QString" value="MM"/>
+            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+            <Option name="outline_style" type="QString" value="solid"/>
+            <Option name="outline_width" type="QString" value="0.06"/>
+            <Option name="outline_width_unit" type="QString" value="MM"/>
+            <Option name="style" type="QString" value="solid"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
@@ -511,39 +579,6 @@
         </layer>
       </symbol>
       <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="7" type="fill">
-        <data_defined_properties>
-          <Option type="Map">
-            <Option name="name" type="QString" value=""/>
-            <Option name="properties"/>
-            <Option name="type" type="QString" value="collection"/>
-          </Option>
-        </data_defined_properties>
-        <layer class="SVGFill" enabled="1" id="{b02e3522-cb10-49b3-9be8-d06ec33ebc97}" locked="0" pass="0">
-          <Option type="Map">
-            <Option name="angle" type="QString" value="0"/>
-            <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
-            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
-            <Option name="outline_width" type="QString" value="0.26"/>
-            <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="outline_width_unit" type="QString" value="MM"/>
-            <Option name="parameters"/>
-            <Option name="pattern_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="pattern_width_unit" type="QString" value="MM"/>
-            <Option name="svgFile" type="QString" value="C:/Temp/Kart/topographic-qgis/layer-style/topo50_svg/topo50_shingle_poly.svg"/>
-            <Option name="svg_outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="svg_outline_width_unit" type="QString" value="MM"/>
-            <Option name="width" type="QString" value="10"/>
-          </Option>
-          <data_defined_properties>
-            <Option type="Map">
-              <Option name="name" type="QString" value=""/>
-              <Option name="properties"/>
-              <Option name="type" type="QString" value="collection"/>
-            </Option>
-          </data_defined_properties>
-        </layer>
-      </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="8" type="fill">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -604,6 +639,37 @@
             <Option name="svg_outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="svg_outline_width_unit" type="QString" value="MM"/>
             <Option name="width" type="QString" value="4.5"/>
+          </Option>
+          <data_defined_properties>
+            <Option type="Map">
+              <Option name="name" type="QString" value=""/>
+              <Option name="properties"/>
+              <Option name="type" type="QString" value="collection"/>
+            </Option>
+          </data_defined_properties>
+        </layer>
+      </symbol>
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="8" type="fill">
+        <data_defined_properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data_defined_properties>
+        <layer class="SimpleFill" enabled="1" id="{d21fe6a4-24e4-4c9f-8c1a-701cf874a269}" locked="0" pass="0">
+          <Option type="Map">
+            <Option name="border_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="color" type="QString" value="241,99,235,255,cmyk:0,0.59011214971542358,0.0236057061702013,0.05490196123719215,1"/>
+            <Option name="joinstyle" type="QString" value="bevel"/>
+            <Option name="offset" type="QString" value="0,0"/>
+            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="offset_unit" type="QString" value="MM"/>
+            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+            <Option name="outline_style" type="QString" value="solid"/>
+            <Option name="outline_width" type="QString" value="0.26"/>
+            <Option name="outline_width_unit" type="QString" value="MM"/>
+            <Option name="style" type="QString" value="solid"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">

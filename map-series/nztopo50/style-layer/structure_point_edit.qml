@@ -23,20 +23,19 @@
       <rule filter=" &quot;type&quot;  =  'mast' " key="{3400c3ca-b02c-4506-9f83-20cdf94295f9}" label="mast" symbol="12"/>
       <rule filter=" &quot;type&quot;  =  'radar_dome' " key="{45c22176-18c4-40f7-a90f-8ee4e3669d1f}" label="radar_dome" symbol="13"/>
       <rule filter=" &quot;type&quot;  =  'redoubt' " key="{e9e1ff05-3cda-4bc8-a9cf-3350fde6872d}" label="redoubt" symbol="14"/>
-      <rule filter=" &quot;type&quot;  =  'radar_dome' " key="{7ec278df-877d-4068-aa49-9b1de14124dd}" label="radar_dome" symbol="15"/>
-      <rule filter=" &quot;type&quot;  =  'satellite_station' " key="{c5aa2fae-f1ef-46be-84d7-91ad143df756}" label="satellite_station" symbol="16"/>
-      <rule filter=" &quot;type&quot;  =  'shaft' " key="{1c5369ab-a6bd-4654-9adf-20135bc29954}" label="shaft" symbol="17"/>
-      <rule filter=" &quot;type&quot;  =  'siphon' " key="{0c0c992e-95cb-4e49-adf2-a3d94ed0eb01}" label="siphon" symbol="18"/>
-      <rule filter=" &quot;type&quot;  =  'stockyard' " key="{9583e8a9-51cd-47f3-8299-64d1d12dabaa}" label="stockyard" symbol="19"/>
-      <rule filter="&quot;type&quot; =  'tank'  and  &quot;subtype&quot;   =   'fuel' " key="{cfa9bd81-746c-4170-8c04-9c89f2080ceb}" label="tank_fuel" symbol="20"/>
-      <rule filter="&quot;type&quot; =  'tank'  and  &quot;subtype&quot;  =   'water' " key="{d669ecd9-04bc-4eb6-bcb3-03afff3791ae}" label="tank_water" symbol="21"/>
-      <rule filter=" &quot;type&quot;  =  'tower' " key="{91130986-8e19-4e14-ac2b-e3e32cf91332}" label="tower" symbol="22"/>
-      <rule filter=" &quot;type&quot;  =  'well' " key="{990b096a-15fa-4331-bd4c-f60e43efd76e}" label="well" symbol="23"/>
-      <rule filter=" &quot;type&quot; =   'windmill' and(&quot;structure_use&quot;  =  'historic'   or  &quot;structure_use&quot; is  NULL )" key="{f8951d3f-4e42-44c6-85c2-8a0cde20a737}" label="windmill" symbol="24"/>
-      <rule filter=" &quot;type&quot; =   'windmill' and &quot;structure_use&quot;  =  'power generation'" key="{290ddfc0-4acf-4766-bef4-016dce77637b}" label="windmill_power" symbol="25"/>
-      <rule filter=" &quot;type&quot; =   'wreck' and  &quot;subtype&quot; = 'plane' " key="{fb8c8b49-606b-4c1c-914b-f32de5f8084a}" label="wreck_plane" symbol="26"/>
-      <rule filter=" &quot;type&quot; =   'wreck' and  &quot;subtype&quot; =  'ship' " key="{fb98c753-5adb-46d3-8d2d-6e7ac0303e25}" label="wreck_ship" symbol="27"/>
-      <rule filter="ELSE" key="{7cea4733-ac87-493e-9e4b-875dc4416985}" symbol="28"/>
+      <rule filter=" &quot;type&quot;  =  'satellite_station' " key="{c5aa2fae-f1ef-46be-84d7-91ad143df756}" label="satellite_station" symbol="15"/>
+      <rule filter=" &quot;type&quot;  =  'shaft' " key="{1c5369ab-a6bd-4654-9adf-20135bc29954}" label="shaft" symbol="16"/>
+      <rule filter=" &quot;type&quot;  =  'siphon' " key="{0c0c992e-95cb-4e49-adf2-a3d94ed0eb01}" label="siphon" symbol="17"/>
+      <rule filter=" &quot;type&quot;  =  'stockyard' " key="{9583e8a9-51cd-47f3-8299-64d1d12dabaa}" label="stockyard" symbol="18"/>
+      <rule filter="&quot;type&quot; =  'tank'  and  &quot;subtype&quot;   =   'fuel' " key="{cfa9bd81-746c-4170-8c04-9c89f2080ceb}" label="tank_fuel" symbol="19"/>
+      <rule filter="&quot;type&quot; =  'tank'  and  &quot;subtype&quot;  =   'water' " key="{d669ecd9-04bc-4eb6-bcb3-03afff3791ae}" label="tank_water" symbol="20"/>
+      <rule filter=" &quot;type&quot;  =  'tower' " key="{91130986-8e19-4e14-ac2b-e3e32cf91332}" label="tower" symbol="21"/>
+      <rule filter=" &quot;type&quot;  =  'well' " key="{990b096a-15fa-4331-bd4c-f60e43efd76e}" label="well" symbol="22"/>
+      <rule filter=" &quot;type&quot; =   'windmill' and( &quot;subtype&quot;   =  'historic'   or   &quot;subtype&quot; is  NULL )" key="{f8951d3f-4e42-44c6-85c2-8a0cde20a737}" label="windmill" symbol="23"/>
+      <rule filter=" &quot;type&quot;  =  'windmill' and &quot;subtype&quot;  = 'power_generation'" key="{290ddfc0-4acf-4766-bef4-016dce77637b}" label="windmill_power" symbol="24"/>
+      <rule filter=" &quot;type&quot; =   'wreck' and  &quot;subtype&quot; = 'plane' " key="{fb8c8b49-606b-4c1c-914b-f32de5f8084a}" label="wreck_plane" symbol="25"/>
+      <rule filter=" &quot;type&quot; =   'wreck' and  &quot;subtype&quot; =  'ship' " key="{fb98c753-5adb-46d3-8d2d-6e7ac0303e25}" label="wreck_ship" symbol="26"/>
+      <rule filter="ELSE" key="{7cea4733-ac87-493e-9e4b-875dc4416985}" symbol="27"/>
     </rules>
     <symbols>
       <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="0" type="marker">
@@ -87,7 +86,7 @@
         </data_defined_properties>
         <layer class="SimpleMarker" enabled="1" id="{106c0d4e-962a-4f69-8c95-ed4effaaffa7}" locked="0" pass="0">
           <Option type="Map">
-            <Option name="angle" type="QString" value="45"/>
+            <Option name="angle" type="QString" value="0"/>
             <Option name="cap_style" type="QString" value="square"/>
             <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
             <Option name="horizontal_anchor_point" type="QString" value="1"/>
@@ -110,7 +109,13 @@
           <data_defined_properties>
             <Option type="Map">
               <Option name="name" type="QString" value=""/>
-              <Option name="properties"/>
+              <Option name="properties" type="Map">
+                <Option name="angle" type="Map">
+                  <Option name="active" type="bool" value="true"/>
+                  <Option name="expression" type="QString" value="&quot;orientation&quot;"/>
+                  <Option name="type" type="int" value="3"/>
+                </Option>
+              </Option>
               <Option name="type" type="QString" value="collection"/>
             </Option>
           </data_defined_properties>
@@ -407,44 +412,6 @@
             <Option name="type" type="QString" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SvgMarker" enabled="1" id="{6601a766-1e90-4d81-8eef-0c555c047e46}" locked="0" pass="0">
-          <Option type="Map">
-            <Option name="angle" type="QString" value="0"/>
-            <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
-            <Option name="fixedAspectRatio" type="QString" value="0"/>
-            <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_radar_dome.svg"/>
-            <Option name="offset" type="QString" value="0,0"/>
-            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="offset_unit" type="QString" value="MM"/>
-            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
-            <Option name="outline_width" type="QString" value="0"/>
-            <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="outline_width_unit" type="QString" value="MM"/>
-            <Option name="parameters"/>
-            <Option name="scale_method" type="QString" value="diameter"/>
-            <Option name="size" type="QString" value="1"/>
-            <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="size_unit" type="QString" value="MM"/>
-            <Option name="vertical_anchor_point" type="QString" value="1"/>
-          </Option>
-          <data_defined_properties>
-            <Option type="Map">
-              <Option name="name" type="QString" value=""/>
-              <Option name="properties"/>
-              <Option name="type" type="QString" value="collection"/>
-            </Option>
-          </data_defined_properties>
-        </layer>
-      </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="16" type="marker">
-        <data_defined_properties>
-          <Option type="Map">
-            <Option name="name" type="QString" value=""/>
-            <Option name="properties"/>
-            <Option name="type" type="QString" value="collection"/>
-          </Option>
-        </data_defined_properties>
         <layer class="SimpleMarker" enabled="1" id="{21422811-dc12-4bf4-865e-4d7b1066f887}" locked="0" pass="0">
           <Option type="Map">
             <Option name="angle" type="QString" value="0"/>
@@ -476,7 +443,7 @@
           </data_defined_properties>
         </layer>
       </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="17" type="marker">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="16" type="marker">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -514,7 +481,7 @@
           </data_defined_properties>
         </layer>
       </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="18" type="marker">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="17" type="marker">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -553,7 +520,7 @@
           </data_defined_properties>
         </layer>
       </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="19" type="marker">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="18" type="marker">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -578,6 +545,44 @@
             <Option name="parameters"/>
             <Option name="scale_method" type="QString" value="diameter"/>
             <Option name="size" type="QString" value="1.2"/>
+            <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="size_unit" type="QString" value="MM"/>
+            <Option name="vertical_anchor_point" type="QString" value="1"/>
+          </Option>
+          <data_defined_properties>
+            <Option type="Map">
+              <Option name="name" type="QString" value=""/>
+              <Option name="properties"/>
+              <Option name="type" type="QString" value="collection"/>
+            </Option>
+          </data_defined_properties>
+        </layer>
+      </symbol>
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="19" type="marker">
+        <data_defined_properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data_defined_properties>
+        <layer class="SvgMarker" enabled="1" id="{27e29cda-9cf8-4d8d-8560-3fc87246f3b9}" locked="0" pass="0">
+          <Option type="Map">
+            <Option name="angle" type="QString" value="0"/>
+            <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
+            <Option name="fixedAspectRatio" type="QString" value="0"/>
+            <Option name="horizontal_anchor_point" type="QString" value="1"/>
+            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_tank_fuel.svg"/>
+            <Option name="offset" type="QString" value="0,0"/>
+            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="offset_unit" type="QString" value="MM"/>
+            <Option name="outline_color" type="QString" value="96,96,96,255,hsv:0,0,0.37735560536384583,1"/>
+            <Option name="outline_width" type="QString" value="0.4"/>
+            <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="outline_width_unit" type="QString" value="MM"/>
+            <Option name="parameters"/>
+            <Option name="scale_method" type="QString" value="diameter"/>
+            <Option name="size" type="QString" value="0.9"/>
             <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="size_unit" type="QString" value="MM"/>
             <Option name="vertical_anchor_point" type="QString" value="1"/>
@@ -637,44 +642,6 @@
             <Option name="type" type="QString" value="collection"/>
           </Option>
         </data_defined_properties>
-        <layer class="SvgMarker" enabled="1" id="{27e29cda-9cf8-4d8d-8560-3fc87246f3b9}" locked="0" pass="0">
-          <Option type="Map">
-            <Option name="angle" type="QString" value="0"/>
-            <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
-            <Option name="fixedAspectRatio" type="QString" value="0"/>
-            <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_tank_fuel.svg"/>
-            <Option name="offset" type="QString" value="0,0"/>
-            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="offset_unit" type="QString" value="MM"/>
-            <Option name="outline_color" type="QString" value="96,96,96,255,hsv:0,0,0.37735560536384583,1"/>
-            <Option name="outline_width" type="QString" value="0.4"/>
-            <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="outline_width_unit" type="QString" value="MM"/>
-            <Option name="parameters"/>
-            <Option name="scale_method" type="QString" value="diameter"/>
-            <Option name="size" type="QString" value="0.9"/>
-            <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="size_unit" type="QString" value="MM"/>
-            <Option name="vertical_anchor_point" type="QString" value="1"/>
-          </Option>
-          <data_defined_properties>
-            <Option type="Map">
-              <Option name="name" type="QString" value=""/>
-              <Option name="properties"/>
-              <Option name="type" type="QString" value="collection"/>
-            </Option>
-          </data_defined_properties>
-        </layer>
-      </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="21" type="marker">
-        <data_defined_properties>
-          <Option type="Map">
-            <Option name="name" type="QString" value=""/>
-            <Option name="properties"/>
-            <Option name="type" type="QString" value="collection"/>
-          </Option>
-        </data_defined_properties>
         <layer class="SimpleMarker" enabled="1" id="{0855993b-02ac-4fb3-82fd-01eba17e7e6d}" locked="0" pass="0">
           <Option type="Map">
             <Option name="angle" type="QString" value="0"/>
@@ -706,7 +673,7 @@
           </data_defined_properties>
         </layer>
       </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="22" type="marker">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="21" type="marker">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -744,7 +711,7 @@
           </data_defined_properties>
         </layer>
       </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="23" type="marker">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="22" type="marker">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -782,7 +749,7 @@
           </data_defined_properties>
         </layer>
       </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="24" type="marker">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="23" type="marker">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -820,7 +787,7 @@
           </data_defined_properties>
         </layer>
       </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="25" type="marker">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="24" type="marker">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -858,7 +825,7 @@
           </data_defined_properties>
         </layer>
       </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="26" type="marker">
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="25" type="marker">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -887,6 +854,44 @@
             <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="size_unit" type="QString" value="MM"/>
             <Option name="vertical_anchor_point" type="QString" value="1"/>
+          </Option>
+          <data_defined_properties>
+            <Option type="Map">
+              <Option name="name" type="QString" value=""/>
+              <Option name="properties"/>
+              <Option name="type" type="QString" value="collection"/>
+            </Option>
+          </data_defined_properties>
+        </layer>
+      </symbol>
+      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="26" type="marker">
+        <data_defined_properties>
+          <Option type="Map">
+            <Option name="name" type="QString" value=""/>
+            <Option name="properties"/>
+            <Option name="type" type="QString" value="collection"/>
+          </Option>
+        </data_defined_properties>
+        <layer class="SvgMarker" enabled="1" id="{d2e6263b-21cf-4ef3-8d89-a3076b018e9b}" locked="0" pass="0">
+          <Option type="Map">
+            <Option name="angle" type="QString" value="0"/>
+            <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
+            <Option name="fixedAspectRatio" type="QString" value="0"/>
+            <Option name="horizontal_anchor_point" type="QString" value="1"/>
+            <Option name="name" type="QString" value="C:/Temp/Kart/topographic-qgis/map-series/nztopo50/svg/nztopo50_wreck_ship.svg"/>
+            <Option name="offset" type="QString" value="0,0"/>
+            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="offset_unit" type="QString" value="MM"/>
+            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
+            <Option name="outline_width" type="QString" value="0.1"/>
+            <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="outline_width_unit" type="QString" value="MM"/>
+            <Option name="parameters"/>
+            <Option name="scale_method" type="QString" value="diameter"/>
+            <Option name="size" type="QString" value="3"/>
+            <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
+            <Option name="size_unit" type="QString" value="MM"/>
+            <Option name="vertical_anchor_point" type="QString" value="2"/>
           </Option>
           <data_defined_properties>
             <Option type="Map">
@@ -898,45 +903,6 @@
         </layer>
       </symbol>
       <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="27" type="marker">
-        <data_defined_properties>
-          <Option type="Map">
-            <Option name="name" type="QString" value=""/>
-            <Option name="properties"/>
-            <Option name="type" type="QString" value="collection"/>
-          </Option>
-        </data_defined_properties>
-        <layer class="SimpleMarker" enabled="1" id="{604b6dcd-9b8f-4e95-bc72-e479b6bbab12}" locked="0" pass="0">
-          <Option type="Map">
-            <Option name="angle" type="QString" value="0"/>
-            <Option name="cap_style" type="QString" value="round"/>
-            <Option name="color" type="QString" value="0,0,0,255,cmyk:0,0,0,1,1"/>
-            <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="joinstyle" type="QString" value="round"/>
-            <Option name="name" type="QString" value="cross2"/>
-            <Option name="offset" type="QString" value="0,0"/>
-            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="offset_unit" type="QString" value="MM"/>
-            <Option name="outline_color" type="QString" value="35,35,35,255,rgb:0.1372549,0.1372549,0.1372549,1"/>
-            <Option name="outline_style" type="QString" value="solid"/>
-            <Option name="outline_width" type="QString" value="0.1"/>
-            <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="outline_width_unit" type="QString" value="MM"/>
-            <Option name="scale_method" type="QString" value="diameter"/>
-            <Option name="size" type="QString" value="1"/>
-            <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="size_unit" type="QString" value="MM"/>
-            <Option name="vertical_anchor_point" type="QString" value="1"/>
-          </Option>
-          <data_defined_properties>
-            <Option type="Map">
-              <Option name="name" type="QString" value=""/>
-              <Option name="properties"/>
-              <Option name="type" type="QString" value="collection"/>
-            </Option>
-          </data_defined_properties>
-        </layer>
-      </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="28" type="marker">
         <data_defined_properties>
           <Option type="Map">
             <Option name="name" type="QString" value=""/>
@@ -1166,7 +1132,7 @@
               <Option name="properties" type="Map">
                 <Option name="angle" type="Map">
                   <Option name="active" type="bool" value="true"/>
-                  <Option name="expression" type="QString" value="360-( &quot;orientation&quot; /3.142)*180"/>
+                  <Option name="expression" type="QString" value="&quot;orientation&quot;"/>
                   <Option name="type" type="int" value="3"/>
                 </Option>
               </Option>
@@ -1210,7 +1176,7 @@
               <Option name="properties" type="Map">
                 <Option name="angle" type="Map">
                   <Option name="active" type="bool" value="true"/>
-                  <Option name="expression" type="QString" value="360-( &quot;orientation&quot; /3.142)*180"/>
+                  <Option name="expression" type="QString" value="&quot;orientation&quot;"/>
                   <Option name="type" type="int" value="3"/>
                 </Option>
               </Option>
@@ -1254,7 +1220,7 @@
               <Option name="properties" type="Map">
                 <Option name="angle" type="Map">
                   <Option name="active" type="bool" value="true"/>
-                  <Option name="expression" type="QString" value="360-( &quot;orientation&quot; /3.142)*180"/>
+                  <Option name="expression" type="QString" value="&quot;orientation&quot;"/>
                   <Option name="type" type="int" value="3"/>
                 </Option>
               </Option>

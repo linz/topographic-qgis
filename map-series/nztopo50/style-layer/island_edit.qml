@@ -24,9 +24,9 @@
             <Option name="offset" type="QString" value="0,0"/>
             <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
             <Option name="offset_unit" type="QString" value="MM"/>
-            <Option name="outline_color" type="QString" value="0,131,187,255,rgb:0,0.5137255,0.7333333,1"/>
+            <Option name="outline_color" type="QString" value="0,158,255,255,rgb:0,0.6196079,1,1"/>
             <Option name="outline_style" type="QString" value="solid"/>
-            <Option name="outline_width" type="QString" value="0.1"/>
+            <Option name="outline_width" type="QString" value="0.06"/>
             <Option name="outline_width_unit" type="QString" value="MM"/>
             <Option name="style" type="QString" value="solid"/>
           </Option>

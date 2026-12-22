@@ -146,32 +146,43 @@
   </elevation>
   <renderer-v2 enableorderby="0" forceraster="0" referencescale="50000" symbollevels="0" type="RuleRenderer">
     <rules key="{3988fd85-e117-45ad-8c63-a423b578c305}">
-      <rule filter="&quot;type&quot; = 'beacon' and &quot;subtype&quot;  is  NULL " key="{789b1f2b-ac7f-4afc-81e7-0a5cd667d0ab}" label="beacon" symbol="0"/>
-      <rule filter="&quot;type&quot; = 'beacon' and &quot;subtype&quot;  =  'lighthouse' " key="{246dec73-7b1c-4878-b282-b4aec11f7a93}" label="beacon_lighthouse" symbol="1"/>
-      <rule filter=" &quot;type&quot;  =  'bivouac' and &quot;material&quot; is  NULL " key="{8436d39e-6f6e-414b-b628-44ab9d9b6853}" label="bivouac" symbol="2"/>
-      <rule filter=" &quot;type&quot;  =  'bivouac' and &quot;material&quot;  =  'rock' " key="{85dc6641-9067-4fb6-9201-6b04dfb850d8}" label="bivouac_rock" symbol="3"/>
+      <rule filter="&quot;type&quot; = 'beacon'" key="{0b22b062-e47a-4f17-a7ed-22604065325f}" label="beacon">
+        <rule filter=" &quot;subtype&quot;  is  NULL " key="{51e31c70-bcdb-4015-9e94-087f8c2f326a}" label="marine beacon" symbol="0"/>
+        <rule filter=" &quot;subtype&quot;  =  'lighthouse' " key="{d989088d-8243-4a29-b22d-29aeb2a3ee12}" label="lighthouse" symbol="1"/>
+      </rule>
+      <rule filter=" &quot;type&quot;  =  'bivouac' " key="{8fc10272-7966-404d-bc3a-69ce2c914000}" label="bivouac">
+        <rule filter="ELSE" key="{0caedaa7-3681-4f68-bb35-13cb39aa7359}" label="bivouac" symbol="2"/>
+        <rule filter=" &quot;material&quot;  =  'rock' " key="{a39286f4-55e7-4962-b711-beee75efcbac}" label="rock" symbol="3"/>
+      </rule>
       <rule filter=" &quot;type&quot;  =  'buoy' " key="{1674424b-db02-4879-86b4-303c6b4233ca}" label="buoy" symbol="4"/>
       <rule filter=" &quot;type&quot;  =  'chimney' " key="{81560d3e-9dd7-431b-a18d-102b3f3b870a}" label="chimney" symbol="5"/>
       <rule filter=" &quot;type&quot;  =  'dredge' " key="{00b54216-9b0a-4dda-a0bf-115b4664721a}" label="dredge" symbol="6"/>
       <rule filter=" &quot;type&quot;  =  'flare' " key="{4d49dec8-961c-4e24-bea9-730ec6cfc527}" label="flare" symbol="7"/>
       <rule filter=" &quot;type&quot;  =  'floodgate' " key="{0b20c5f1-1c1c-4efa-a67d-bb3c812a068d}" label="floodgate" symbol="8"/>
-      <rule filter=" &quot;type&quot;  =  'gate' and  &quot;restrictions&quot;  is NULL " key="{86441cd4-58c7-4d31-bee4-1aed5f5da62b}" label="gate" symbol="9"/>
-      <rule filter=" &quot;type&quot;  =  'gate' and &quot;restrictions&quot;  =  'locked' " key="{e59653de-bcb7-47a4-9621-c7bf364cfe42}" label="gate_locked" symbol="10"/>
+      <rule filter=" &quot;type&quot;  =  'gate' " key="{7c399c72-3508-4354-aa75-50b120048fe9}" label="gate">
+        <rule filter="ELSE" key="{7f5fa73a-ee19-4bd4-bf7b-a170ac83dcae}" label="gate" symbol="9"/>
+        <rule filter=" &quot;restrictions&quot;  =  'locked' " key="{7703996e-3257-48cc-becb-1655539109f1}" label="locked" symbol="10"/>
+      </rule>
       <rule filter=" &quot;type&quot;  =  'ladder' " key="{40f7bfd3-f6c7-4215-95a5-b3b0c0c6b24f}" label="ladder" symbol="11"/>
       <rule filter=" &quot;type&quot;  =  'mast' " key="{3400c3ca-b02c-4506-9f83-20cdf94295f9}" label="mast" symbol="12"/>
       <rule filter=" &quot;type&quot;  =  'redoubt' " key="{e9e1ff05-3cda-4bc8-a9cf-3350fde6872d}" label="redoubt" symbol="13"/>
       <rule filter=" &quot;type&quot;  =  'shaft' " key="{1c5369ab-a6bd-4654-9adf-20135bc29954}" label="shaft" symbol="14"/>
       <rule filter=" &quot;type&quot;  =  'siphon' " key="{0c0c992e-95cb-4e49-adf2-a3d94ed0eb01}" label="siphon" symbol="15"/>
       <rule filter=" &quot;type&quot;  =  'stockyard' " key="{9583e8a9-51cd-47f3-8299-64d1d12dabaa}" label="stockyard" symbol="16"/>
-      <rule filter="&quot;type&quot; =  'tank'  and &quot;stored_item&quot;  =   'fuel' " key="{cfa9bd81-746c-4170-8c04-9c89f2080ceb}" label="tank_fuel" symbol="17"/>
-      <rule filter="&quot;type&quot; =  'tank'  and &quot;stored_item&quot; =   'water' " key="{d669ecd9-04bc-4eb6-bcb3-03afff3791ae}" label="tank_water" symbol="18"/>
+      <rule filter="&quot;type&quot; =  'tank' " key="{5600961e-d676-4498-a3e8-96470b9e6cb7}" label="tank">
+        <rule filter=" &quot;stored_item&quot;  =   'fuel' " key="{4f2bd5ea-e0c3-4a99-bdc6-aadb9da97657}" label="fuel" symbol="17"/>
+        <rule filter=" &quot;stored_item&quot; =   'water' " key="{bd5bca4d-9a66-45e8-98a0-98f1b9a5596a}" label="water" symbol="18"/>
+      </rule>
       <rule filter=" &quot;type&quot;  =  'tower' " key="{91130986-8e19-4e14-ac2b-e3e32cf91332}" label="tower" symbol="19"/>
       <rule filter=" &quot;type&quot;  =  'well' " key="{990b096a-15fa-4331-bd4c-f60e43efd76e}" label="well" symbol="20"/>
-      <rule filter=" &quot;type&quot; =   'windmill' and(&quot;structure_use&quot;  =  'historic'   or  &quot;structure_use&quot; is  NULL )" key="{f8951d3f-4e42-44c6-85c2-8a0cde20a737}" label="windmill" symbol="21"/>
-      <rule filter=" &quot;type&quot; =   'windmill' and &quot;structure_use&quot;  =  'power generation'" key="{290ddfc0-4acf-4766-bef4-016dce77637b}" label="windmill_power" symbol="22"/>
-      <rule filter=" &quot;type&quot; =   'wreck' and  &quot;wreck_of&quot; = 'plane' " key="{ef9aebe2-37b5-49dc-a7f8-c34b6bf5e84d}" label="wreck_plane" symbol="23"/>
-      <rule filter=" &quot;type&quot; =   'wreck' and  &quot;wreck_of&quot; =  'ship' " key="{fb98c753-5adb-46d3-8d2d-6e7ac0303e25}" label="wreck_ship" symbol="24"/>
-      <rule filter="ELSE" key="{7cea4733-ac87-493e-9e4b-875dc4416985}" symbol="25"/>
+      <rule filter=" &quot;type&quot; =   'windmill' " key="{5f90bf99-6666-4f43-a32c-0c6adbf5eb77}" label="windmill">
+        <rule filter=" &quot;structure_use&quot;  =  'historic' " key="{c55c147b-4701-47d2-8c84-e74c500fc5c9}" label="windmill" symbol="21"/>
+        <rule filter="ELSE" key="{32613de6-32da-4fda-9b68-9ee9e477feb6}" label="windmill" symbol="22"/>
+      </rule>
+      <rule filter=" &quot;type&quot; =   'wreck' " key="{c653c372-8fb1-4bf0-b932-edd652268d98}" label="wreck">
+        <rule filter="  &quot;wreck_of&quot; = 'plane' " key="{09f849d0-be15-4585-826e-9a061e6d6666}" label="plane" symbol="23"/>
+        <rule filter="  &quot;wreck_of&quot; =  'ship' " key="{969964d5-4ad4-4c8d-a201-be91dc92eb22}" label="ship" symbol="24"/>
+      </rule>
     </rules>
     <symbols>
       <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="0" type="marker">
@@ -963,45 +974,6 @@
           </data_defined_properties>
         </layer>
       </symbol>
-      <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="25" type="marker">
-        <data_defined_properties>
-          <Option type="Map">
-            <Option name="name" type="QString" value=""/>
-            <Option name="properties"/>
-            <Option name="type" type="QString" value="collection"/>
-          </Option>
-        </data_defined_properties>
-        <layer class="SimpleMarker" enabled="1" id="{4f9d743e-62c8-4a2a-b406-63dd232a2554}" locked="0" pass="0">
-          <Option type="Map">
-            <Option name="angle" type="QString" value="0"/>
-            <Option name="cap_style" type="QString" value="square"/>
-            <Option name="color" type="QString" value="240,0,236,255,rgb:0.9411765,0,0.9254902,1"/>
-            <Option name="horizontal_anchor_point" type="QString" value="1"/>
-            <Option name="joinstyle" type="QString" value="bevel"/>
-            <Option name="name" type="QString" value="circle"/>
-            <Option name="offset" type="QString" value="0,0"/>
-            <Option name="offset_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="offset_unit" type="QString" value="MM"/>
-            <Option name="outline_color" type="QString" value="179,93,142,255,rgb:0.7019608,0.3647059,0.5568628,1"/>
-            <Option name="outline_style" type="QString" value="no"/>
-            <Option name="outline_width" type="QString" value="0.4"/>
-            <Option name="outline_width_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="outline_width_unit" type="QString" value="MM"/>
-            <Option name="scale_method" type="QString" value="diameter"/>
-            <Option name="size" type="QString" value="2"/>
-            <Option name="size_map_unit_scale" type="QString" value="3x:0,0,0,0,0,0"/>
-            <Option name="size_unit" type="QString" value="MM"/>
-            <Option name="vertical_anchor_point" type="QString" value="1"/>
-          </Option>
-          <data_defined_properties>
-            <Option type="Map">
-              <Option name="name" type="QString" value=""/>
-              <Option name="properties"/>
-              <Option name="type" type="QString" value="collection"/>
-            </Option>
-          </data_defined_properties>
-        </layer>
-      </symbol>
       <symbol alpha="1" clip_to_extent="1" force_rhr="0" frame_rate="10" is_animated="0" name="3" type="marker">
         <data_defined_properties>
           <Option type="Map">
@@ -1337,6 +1309,12 @@
     <Option type="Map">
       <Option name="dualview/previewExpressions" type="List">
         <Option type="QString" value="COALESCE( &quot;name&quot;, '&lt;NULL>' )"/>
+        <Option type="invalid"/>
+        <Option type="QString" value="COALESCE( &quot;name&quot;, '&lt;NULL>' )"/>
+        <Option type="QString" value="COALESCE( &quot;name&quot;, '&lt;NULL>' )"/>
+        <Option type="invalid"/>
+        <Option type="QString" value="COALESCE( &quot;name&quot;, '&lt;NULL>' )"/>
+        <Option type="invalid"/>
       </Option>
       <Option name="embeddedWidgets/count" type="int" value="0"/>
       <Option name="variableNames"/>
@@ -1554,7 +1532,7 @@
   <attributeactions>
     <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
   </attributeactions>
-  <attributetableconfig actionWidgetStyle="dropDown" sortExpression="&quot;type&quot;" sortOrder="0">
+  <attributetableconfig actionWidgetStyle="dropDown" sortExpression="&quot;structure_use&quot;" sortOrder="1">
     <columns>
       <column hidden="0" name="t50_fid" type="field" width="-1"/>
       <column hidden="0" name="structure_use" type="field" width="-1"/>
