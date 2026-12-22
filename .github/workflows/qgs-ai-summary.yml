@@ -1,8 +1,8 @@
 name: qgs-ai-summary
 
 # Post a concise, human-readable summary of the real changes to QGIS .qgs
-# project files on a PR. scripts/qgs-diff.py builds a churn-free diff of the
-# changed files; the GitHub Copilot CLI turns it into per-file bullet points;
+# project files and .qml layer style files on a PR. scripts/qgs-diff.py builds
+# a churn-free diff of the changed files; the GitHub Copilot CLI turns it into per-file bullet points;
 # the result is posted as a single self-updating PR comment. Nothing derived
 # is committed.
 
@@ -10,6 +10,7 @@ on:
   pull_request:
     paths:
       - '**/*.qgs'
+      - '**/*.qml'
 
 permissions:
   contents: read
